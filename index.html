@@ -221,6 +221,11 @@
   @keyframes twinkle { from { opacity: .25; transform: scale(.8); } to { opacity: 1; transform: scale(1.15); } }
   @media (prefers-reduced-motion: reduce) { .garland, .star { animation: none !important; } }
   .cta-icon { font-size: 30px; line-height: 1; flex-shrink: 0; }
+  .btn-adult { border: 1px solid var(--line); background: rgba(0,0,0,.25); color: var(--text); border-radius: 3px; padding: 8px 12px; cursor: pointer; font: inherit; font-size: 13.5px; white-space: nowrap; }
+  .btn-adult:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-adult[aria-pressed="true"] { background: rgba(201,72,60,.25); border-color: #c9483c; }
+  .dlc-badge { position: absolute; bottom: 10px; right: 10px; padding: 3px 8px; border-radius: 4px; background: #1f6b9a; color: #fff; font-size: 12px; font-weight: 800; }
+  .age-badge { position: absolute; bottom: 10px; right: 10px; padding: 3px 8px; border-radius: 4px; background: #c9483c; color: #fff; font-size: 12px; font-weight: 800; }
   .copies { position: absolute; top: 12px; right: 10px; padding: 4px 9px; border-radius: 12px; background: rgba(26,8,12,.82); border: 1px solid var(--accent); color: var(--accent); font-size: 12.5px; font-weight: 800; }
   .panel .status.ok { background: rgba(60,190,100,.14); border-color: #3dbe64; }
   .panel ul.resv { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 6px; }
@@ -263,6 +268,8 @@
       <option value="rating">Mieux notés</option>
     </select>
     <label class="chk"><input type="checkbox" id="onlyFree"> Encore disponibles seulement</label>
+    <button type="button" class="btn-adult" id="adultBtn" aria-pressed="false">🔞 Voir les jeux 18+</button>
+    <button type="button" class="btn-adult" id="dlcBtn" aria-pressed="false">🧩 Voir les DLC</button>
     <span class="count" id="count" aria-live="polite"></span>
     <div class="auth" id="auth"></div>
   </div>
@@ -350,7 +357,22 @@
   const nCopies = (g) => g.copies || 1;
   const freeCopies = (g) => Math.max(0, nCopies(g) - resOf(g).length);
   const allSent = (g) => resOf(g).length > 0 && resOf(g).length >= nCopies(g) && resOf(g).every((r) => r.sent);
-  const shownGames = () => games.filter((g) => isAdmin() || !allSent(g));
+  // Jeux 18+ : masqués par défaut, affichés seulement après confirmation d'âge (pas mémorisée)
+  let showAdult = false, showDlc = false;
+  const isAdult = (g) => g.adult === true || /^sakura\b/i.test(g.name);
+  // DLC / extensions / packs de bonus : repérés par Steam (g.dlc) ou par leur nom ; masqués par défaut
+  const DLC_NAMES = [/\bdlc\b/i, /deluxe kit/i, /pack deluxe/i, /generation zero/i, /iceborne/i, /sunbreak/i,
+    /^carcassonne - (inns|the river|the princess|traders|winter)/i, /^splendor - /i, /^terraforming mars - /i];
+  const isDlc = (g) => g.dlc === true || (!isAdult(g) && DLC_NAMES.some((r) => r.test(g.name)));
+  const shownGames = () => games.filter((g) => (isAdmin() || !allSent(g)) && (showAdult || !isAdult(g)) && (showDlc || !isDlc(g)));
+  function updateFilterBtns() {
+    const na = games.filter(isAdult).length, nd = games.filter(isDlc).length;
+    const a = $('#adultBtn'), d = $('#dlcBtn');
+    a.hidden = na === 0; d.hidden = nd === 0;
+    a.setAttribute('aria-pressed', String(showAdult)); d.setAttribute('aria-pressed', String(showDlc));
+    a.textContent = showAdult ? '🔞 Masquer les jeux 18+' : `🔞 Voir les jeux 18+ (${na})`;
+    d.textContent = showDlc ? '🧩 Masquer les DLC' : `🧩 Voir les DLC (${nd})`;
+  }
 
   function visibleGames() {
     const q = $('#q').value.trim().toLowerCase();
@@ -371,6 +393,7 @@
     const list = visibleGames();
     const pool = shownGames();
     const free = pool.filter((g) => freeCopies(g) > 0).length;
+    updateFilterBtns();
     $('#count').textContent = `${pool.length} jeux, ${free} encore disponibles`;
     if (!list.length) { grid.innerHTML = '<p class="empty">Aucun jeu ne correspond à ta recherche.</p>'; return; }
     grid.innerHTML = list.map((g) => {
@@ -381,6 +404,7 @@
       return `<button class="card ${free === 0 ? 'reserved' : ''} ${g.appid === activeId ? 'active' : ''}" data-id="${g.appid}" aria-label="${esc(g.name)}${free === 0 ? ', plus disponible' : ''}">
         <img class="cover" loading="lazy" src="${esc(g.image)}" alt="Jaquette de ${esc(g.name)}" data-fallback="${esc(g.header)}">
         ${ribbon}
+        ${isAdult(g) ? '<span class="age-badge">18+</span>' : isDlc(g) ? '<span class="dlc-badge">DLC</span>' : ''}
         ${n > 1 && free > 0 ? `<span class="copies" title="Clés restantes">🎁 ${free}/${n}</span>` : ''}
         <span class="hover-info">
           <span class="name">${esc(g.name)}</span>
@@ -486,6 +510,12 @@
   }
   $('#close').addEventListener('click', closePanel);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && activeId) closePanel(); });
+  $('#adultBtn').addEventListener('click', () => {
+    if (!showAdult && !confirm('Ces jeux sont réservés aux adultes (18 ans et plus).\n\nConfirmes-tu avoir 18 ans ou plus ?')) return;
+    showAdult = !showAdult;
+    render();
+  });
+  $('#dlcBtn').addEventListener('click', () => { showDlc = !showDlc; render(); });
   ['#q', '#sort', '#onlyFree'].forEach((s) => $(s).addEventListener('input', render));
 
   // ---------- Connexion Twitch (OAuth implicite, tout se passe dans le navigateur) ----------

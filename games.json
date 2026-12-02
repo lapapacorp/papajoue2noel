@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:02:56.626Z",
+ "updatedAt": "2026-12-02T14:50:07.719Z",
  "games": [
   {
    "appid": 673130,
@@ -1275,200 +1275,6 @@
    },
    "reviews": null,
    "url": "https://store.steampowered.com/app/1075190/",
-   "copies": 1
-  },
-  {
-   "appid": 582010,
-   "name": "Monster Hunter: World",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/582010/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
-   "short": "Bienvenue dans le Nouveau Monde ! &quot;Monster Hunter: World&quot; offre une dimension de jeu et une liberté sans commune mesure avec les précédents épisodes. Les chasseurs pourront utiliser un arsenal varié pour chasser un bestiaire unique dans un monde fabuleux !",
-   "about": "Bienvenue dans le Nouveau Monde ! Incarnez un chasseur et traquez des monstres féroces dans un écosystème luxuriant. Utilisez l'environnement, la faune et la flore pour triompher de vos proies. Chassez seul ou avec un à trois autres joueurs, et servez-vous des matériaux récupérés sur les monstres abattus pour fabriquer des pièces d'équipement et affronter des créatures toujours plus redoutables !Bienvenue dans le Nouveau Monde ! Incarnez un chasseur et traquez des monstres féroces dans un écosystème luxuriant. Utilisez l'environnement, la faune et la flore pour triompher de vos proies. Chassez seul ou avec un à trois autres joueurs, et servez-vous des matériaux récupérés sur les monstres abattus pour fabriquer des pièces d'équipement et affronter des créatures toujours plus redoutables !<h2 class=\"bb_tag\" >INTRODUCTION</h2><h2 class=\"bb_tag\" >PRÉSENTATION</h2><strong>Affrontez des monstres gigantesques dans des environnements fabuleux !</strong><br><br>Utilisez les matériaux récoltés pour forger des armes et armures dignes d'un véritable héros qui vous permettront d'affronter des monstres encore plus puissants !<br><br>&quot;Monster Hunter: World&quot;, le dernier opus de la saga, offre une nouvelle dimension de jeu et une sensation de liberté sans commune mesure avec les précédents épisodes. Les chasseurs de tous horizons pourront enfin exploiter leur plein potentiel, et utiliser un arsenal varié pour chasser avec brio un bestiaire unique au design inspiré, dans un monde fabuleux et plein de surprises.<br><span class=\"bb_img_ctn\"></span><br><br><strong>HISTOIRE</strong><br>Une fois tous les 10 ans, les dragons anciens traversent les océans pour rejoindre le continent du Nouveau Monde. Ce mystérieux phénomène est connu sous le nom de &quot;Traversée des anciens&quot;.<br><br>Afin de percer le secret des dragons anciens, la Guilde a formé la Commission de recherche, qui est en charge d'envoyer de grandes flottes en direction du Nouveau Monde.<br><br>Alors que la Commission envoie la Cinquième flotte à la poursuite du Zorah Magdaros, un dragon ancien volcanique colossal, un chasseur parmi d'autres est sur le point de s'embarquer dans une aventure extraordinaire défiant toute imagination.<br><span class=\"bb_img_ctn\"></span><h2 class=\"bb_tag\" >ÉCOSYSTÈME</h2><strong>Un monde plein de vie</strong><br>Il existe différents lieux regorgeant d'une riche biodiversité. Les expéditions au sein de ces régions promettent d'extraordinaires découvertes.<h2 class=\"bb_tag\" >CHASSE</h2><strong>Un arsenal complet et un compagnon fidèle</strong><br>Votre équipement sera votre plus fidèle allié durant votre conquête du Nouveau Monde.<br><br><strong>L'arsenal du chasseur</strong><br>Il y a 14 armes différentes disponibles dans l'arsenal du chasseur. Chacune d'entre elles possède ses propres caractéristiques et attaques. Certains chasseurs ont acquis une grande compétence dans plusieurs armes, tandis que d'autres préfèrent se concentrer sur la maîtrise d'une seule arme.<br><span class=\"bb_img_ctn\"></span><br><br><strong>Les navicioles</strong><br>Vous trouverez différents écofacts de monstres dans chaque région, comme des empreintes ou des traces de griffes. Vos navicioles peuvent mémoriser l'odeur d'un monstre et vous guider vers d'autres écofacts. Au fur et à mesure que vous découvrez de nouveaux écofacts, vos navicioles vous fourniront des informations plus détaillées.<br><span class=\"bb_img_ctn\"></span><br><br><strong>La fronde</strong><br>La fronde est un outil indispensable pour tous les chasseurs. Vous pouvez utiliser des pierres, des noix, ou d'autres objets trouvés sur le terrain comme projectiles. La fronde peut être utilisée comme instrument d'attaque, de diversion ou de transport, vous permettant ainsi d'élaborer de nouvelles stratégies pour chasser vos proies<br><span class=\"bb_img_ctn\"></span><br><br><strong>Outils de survie</strong><br>Les outils de survie peuvent activer de puissants effets pour une durée de temps limitée.<br>Il est possible d'équiper deux outils à la fois.<br>Pour les utiliser, rien de plus simple ! Il suffit de les sélectionner comme n'importe quel objet.<br><span class=\"bb_img_ctn\"></span><br><br><strong>Palicos</strong><br>Les Palicos sont les meilleurs alliés du chasseur.<br>Ces petits félins spécialisés dans l'attaque, la défense, ou la guérison, peuvent utiliser de nombreuses habiletés pour aider leur maître.<br>Les Palicos ont rejoint la Cinquième flotte avec fierté, en tant que membres à part entière de la Commission.<br><span class=\"bb_img_ctn\"></span>",
-   "genres": [
-    "Action"
-   ],
-   "release": "8 aout 2018",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "29,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": 88,
-   "trailer": {
-    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256769113/movie.293x165.jpg?t=1578590979",
-    "mp4": null,
-    "webm": null
-   },
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/582010/",
-   "copies": 2
-  },
-  {
-   "appid": 1446780,
-   "name": "MONSTER HUNTER RISE",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/1446780/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
-   "short": "Dans Monster Hunter Rise, le tout dernier opus de la célèbre série à succès Monster Hunter, vous incarnez un chasseur, partez à la découverte de régions inexplorées et utilisez des armes très variées pour venir à bout de monstres redoutables au cours d'histoires inédites.",
-   "about": "Relevez le défi et rejoignez la chasse ! Dans Monster Hunter Rise, le tout dernier opus de la célèbre série à succès Monster Hunter, vous incarnez un chasseur, partez à la découverte de régions inexplorées et utilisez des armes très variées pour venir à bout de monstres redoutables au cours d'histoires inédites. En outre, la version PC bénéficie de graphismes et performances optimisés.<br><span class=\"bb_img_ctn\"></span><br><br><strong>Monstres féroces et environnements uniques</strong><br>Chassez une myriade de monstres terrifiants et aux comportements uniques. Monstres classiques ou toutes nouvelles créatures inspirées des légendes japonaises, comme le Magnamalo, créature phare du jeu, tous sauront vous donner du fil à retordre. Restez sur le qui-vive si vous voulez amasser des récompenses !<br><br><br><strong>Choisissez vos armes et faites la preuve de vos talents</strong><br>Vous avez le choix parmi 14 types d'armes de mêlée et à distance offrant des styles de jeu uniques. Assénez des coups puissants avec la grande épée, venez à bout des monstres en toute élégance avec l'épée longue, transformez-vous en tourbillon mortel avec les lames doubles, transpercez l'ennemi à la lance ou prenez vos distances avec l'arc et le fusarbalète. Il ne s'agit là que de quelques-unes des armes à votre disposition en jeu, vous n'aurez donc aucun mal à trouver celle qui vous convient !<br><br><br><strong>Devenez un chasseur redoutable à la force de vos mains</strong><br>Chaque monstre abattu offre des matériaux vous permettant de fabriquer ou d'améliorer vos armes et armures. Traquez les créatures les plus sanguinaires pour obtenir les récompenses les plus recherchées. Les coffres vous permettent de changer d'équipement à volonté, les possibilités sont donc infinies !<br><br><br><strong>Chassez des monstres en solo ou en équipe</strong><br>Le Grand-Camp propose des quêtes multijoueurs réunissant jusqu'à 4 joueurs. La difficulté s'adapte en outre au nombre de chasseurs, ce qui signifie qu'en solo comme en groupe de 4, le combat reste toujours à votre portée.<br><br><br><strong>Graphismes soignés, fréquence d'images par seconde illimitée et autres optimisations pour PC</strong><br>Plongez dans de sublimes graphismes en résolution 4K prenant en charge les moniteurs HDR ultra larges et sans limite de fréquence d'images par seconde, pour une expérience de jeu exceptionnelle. Vous aurez aussi immédiatement accès à de nombreuses mises à jour gratuites, qui incluent de nouveaux monstres, équipements, quêtes et bien plus encore.<br><br><br><strong>Découvrez une nouvelle histoire palpitante</strong><br>Le paisible village Kamura est peuplé d'habitants hauts en couleur, mais vivant dans la peur de la Calamité, une attaque de monstres coordonnée et aux conséquences dévastatrices. 50 ans après la dernière Calamité, vous devez les aider à affronter la menace.<br><br><br><strong>Découvrez de nouvelles façons de chasser avec le Filoptère</strong><br>Le Filoptère fait désormais partie intégrante de l'équipement du chasseur ! Il tire des fils de soie aux propriétés spéciales, capables de vous hisser sur les murs et de vous propulser à travers l'environnement, et même d'effectuer des attaques uniques avec chacune des 14 armes du jeu.<br><span class=\"bb_img_ctn\"></span><br><br><strong>Les amis à la rescousse</strong><br>Les Palicos tant aimés sont de retour et cette fois-ci, ils sont accompagnés de tous nouveaux compagnons canins, les Chumskys !<br><span class=\"bb_img_ctn\"></span><br><br><strong>Prenez le contrôle de certains monstres</strong><br>Domptez des monstres déchaînés grâce à la Chevauchée de wyvernes et infligez des dégâts considérables à vos ennemis !<br><span class=\"bb_img_ctn\"></span><br><br><strong>Repoussez les hordes de monstres de la Calamité</strong><br>Défendez le village Kamura dans un nouveau type de quête et soyez prêts à abattre plus de monstres que jamais !",
-   "genres": [
-    "Action"
-   ],
-   "release": "12 janv. 2022",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "39,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": 86,
-   "trailer": {
-    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850915/movie.293x165.jpg?t=1633009793",
-    "mp4": null,
-    "webm": null
-   },
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/1446780/",
-   "copies": 1
-  },
-  {
-   "appid": 1748411,
-   "name": "MONSTER HUNTER RISE Deluxe Kit",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/1748411/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1748411/header.jpg?t=1696394211",
-   "short": "Chassez avec style grâce à une sélection d'accessoires cosmétiques amusants, qui vous permettent d'habiller votre chasseur et vos amis Palico et Palamute et de vous montrer à vos compagnons de jeu ! Vous pouvez même vous exprimer en utilisant des gestes et des poses sympas.",
-   "about": "Chassez avec style grâce à une sélection d'accessoires cosmétiques amusants, qui vous permettent d'habiller votre chasseur et vos amis Palico et Palamute et de vous montrer à vos compagnons de jeu ! Vous pouvez même vous exprimer en utilisant des gestes et des poses sympas.<br /> <br /> - Set d'armure spéciale &quot;Kamurai&quot;<br /> - Pièce d'armure spéciale &quot;Collier shuriken&quot;<br /> - Pièce d'armure spéciale &quot;Collier poisson&quot;<br /> - Set de 4 émotes &quot;Sauts&quot;<br /> - Set de 3 poses &quot;Samouraï&quot;<br /> - Maquillage &quot;Kabuki&quot;<br /> - Coiffure &quot;Izuchi&quot;",
-   "genres": [
-    "Action"
-   ],
-   "release": "12 janv. 2022",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "14,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": null,
-   "trailer": null,
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/1748411/",
-   "copies": 1
-  },
-  {
-   "appid": 1913711,
-   "name": "Pack deluxe de Monster Hunter Rise: Sunbreak",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/1913711/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913711/header.jpg?t=1719450291",
-   "short": "Un contenu supplémentaire exceptionnel vous attend !",
-   "about": "Profitez de ce contenu supplémentaire exceptionnel :<br /> <br /> • Armure spéciale de chasseur &quot;Fléau des dragons&quot;<br /> • Armure spéciale Chumsky &quot;Limier C&quot;<br /> • Armure spéciale Palico &quot; Piété F&quot;<br /> • Émotes &quot;Viser&quot; x 4<br /> • Set de poses &quot;Au combat&quot; x 3<br /> • Maquillage &quot;Yeux élégants&quot;<br /> • Coiffure &quot;Boucles ébouriffées&quot;<br /> <br /> Remarque : les armures spéciales modifient l'apparence de vos personnages sans affecter leurs statistiques ou compétences. Le contenu du Pack deluxe est identique au contenu bonus de l'édition deluxe. Monster Hunter Rise est nécessaire, mais ces éléments peuvent être utilisés indépendamment de Monster Hunter Rise: Sunbreak.",
-   "genres": [
-    "Action"
-   ],
-   "release": "29 juin 2022",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "14,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": null,
-   "trailer": null,
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/1913711/",
-   "copies": 1
-  },
-  {
-   "appid": 891730,
-   "name": "Monster Hunter: World - Pack deluxe",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/891730/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/891730/header.jpg?t=1702367427",
-   "short": "Ajoute les contenus suivants à Monster Hunter: World :Set du samouraï Les armures spéciales changent le look (ou &quot;skin&quot;) de votre personnage, mais sans changer les propriétés de l'armure actuellement équipée.",
-   "about": "Ajoute les contenus suivants à Monster Hunter: World :<br><br><ul class=\"bb_ul\"><li>Set du samouraï<br> Les armures spéciales changent le look (ou &quot;skin&quot;) de votre personnage, mais sans changer les propriétés de l'armure actuellement équipée. Équipez ce set du samouraï par-dessus votre armure pour ressembler à un véritable guerrier de l'époque féodale japonaise ! <br> Note : Les armes ne sont pas incluses.<br><br></li><li>Émote : Zen<br></li><li>Émote : Shuriken<br></li><li>Émote : Sumo<br> Des émotes amusantes à utiliser pour communiquer avec les autres joueurs.<br><br></li><li>Set de stickers : MH All-Stars<br></li><li>Set de stickers : Mascotte steak à point<br> Des stickers rigolos à utiliser lorsque vous chattez avec les autres joueurs.<br><br></li><li>Maquillage : Wyverne<br> Ajoute un nouveau maquillage aux options de personnalisation de personnage dans Monster Hunter: World.<br><br></li><li>Coiffure : Chignon &quot;Chonmage&quot;<br> Ajoute une nouvelle coiffure aux options de personnalisation de personnage dans Monster Hunter: World.</li></ul>",
-   "genres": [
-    "Action"
-   ],
-   "release": "9 aout 2018",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "9,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": null,
-   "trailer": null,
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/891730/",
-   "copies": 1
-  },
-  {
-   "appid": 1118010,
-   "name": "Monster Hunter World: Iceborne",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/1118010/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118010/header.jpg?t=1727684185",
-   "short": "« Explorez le Nouveau Monde et au-delà ! » Avec « Monster Hunter World: Iceborne », les aventures de Monster Hunter: World atteignent des sommets glacés et inégalés. Fort de ses nouveaux monstres, environnements, quêtes, combos d'armes et bien plus encore, Iceborne repousse les limites du gigantesque et phénoménal univers de Monster...",
-   "about": "<strong>Monster Hunter World: Iceborne – une extension monstrueuse</strong><br><br>« Explorez le Nouveau Monde et au-delà ! »<br>Avec « Monster Hunter World: Iceborne », les aventures de Monster Hunter: World atteignent des sommets glacés et inégalés.<br>Fort de ses nouveaux monstres, environnements, quêtes, combos d'armes et bien plus encore, Iceborne repousse les limites du gigantesque et phénoménal univers de Monster Hunter: World.<br><br>Intégrez les rangs de la Commission de Recherche alors qu'elle se lance dans une aventure inoubliable au cœur du Givre éternel, une toundra enneigée qui abrite une horde de monstres légendaires.<br><br><strong>Iceborne DOUBLE quasiment la taille du contenu de Monster Hunter: World</strong><br>・Nouveaux monstres : le nombre de grands monstres passe de 36 à plus de 66, et de nouvelles créatures seront introduites à l'occasion de futures mises à jour gratuites !<br>・Nouveau scénario : le nombre de missions passe de 25 à plus de 50 !<br>・Nouvelles régions : explorez les étendues glacées du Givre éternel !<br>・Nouvelles combos : les combos et attaques inédites font souffler un vent de fraîcheur sur les combats.<br>・Nouvelles armures : équipez et personnalisez votre chasseur avec une grande variété de puissants talents d'armure !<br>・Nouveaux outils : assurez-vous un avantage de taille avec le grappin, un outil révolutionnaire !<br>・Nouvelle base : trouvez des compagnons et préparez-vous au combat dans le tout nouveau centre communautaire de Seliana !<br>・Nouveau niveau de difficulté : repoussez vos limites en vous essayant aux quêtes de Rang Maître !<br>・Nouvelle fin : votre voyage ne s'achèvera pas dans le Fief glorieux !<br>... et bien plus encore !<br><br>Les étendues gelées vous attendent...<br><br><strong>Caractéristiques de la version Steam🄬</strong><br>- Aucune limite du nombre d'images par seconde<br>- Pack de textures haute résolution<br>- Optimisations graphiques<br>- Gestion des écrans panoramiques<br>- Prise en charge DirectX® 12<br>- Amélioration des commandes à la souris et au clavier<br><br><span class=\"bb_img_ctn\"></span><br><br><span class=\"bb_img_ctn\"></span><br><br><span class=\"bb_img_ctn\"></span><br><br><span class=\"bb_img_ctn\"></span>",
-   "genres": [
-    "Action"
-   ],
-   "release": "9 janv. 2020",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "39,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": 87,
-   "trailer": {
-    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256803089/movie.293x165.jpg?t=1601537974",
-    "mp4": null,
-    "webm": null
-   },
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/1118010/",
-   "copies": 1
-  },
-  {
-   "appid": 1118012,
-   "name": "Pack deluxe de Monster Hunter World: Iceborne",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/1118012/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118012/header.jpg?t=1702368865",
-   "short": "Enrichissez votre expérience de jeu pour &quot;Monster Hunter World: Iceborne&quot; avec ce Deluxe Kit qui ajoute à une variété de contenus comme une armure spéciale, des émotes, des stickers, des personnalisations de personnage, et de nouvelles décos pour la chambre du chasseur !",
-   "about": "Enrichissez votre expérience de jeu pour &quot;Monster Hunter World: Iceborne&quot; avec ce Deluxe Kit qui ajoute à une variété de contenus comme une armure spéciale, des émotes, des stickers, des personnalisations de personnage, et de nouvelles décos pour la chambre du chasseur !<br /> <br /> - Armure spéciale &quot;Chevalier d'argent&quot;<br /> - Émote &quot;Danse du sabre&quot;<br /> - Émote &quot;Serment du chevalier&quot;<br /> - Émote &quot;Garde-à-vous&quot;<br /> - Set de stickers &quot;Commission de Recherche 2&quot;<br /> - Set de stickers &quot;Singe d'argent&quot;<br /> - Maquillage &quot;Draco&quot;<br /> - Coiffure &quot;Bohémien&quot;<br /> - Déco de chambre &quot;Set traditionnel&quot;<br /> <br /> Les armures spéciales changent uniquement l'apparence de votre personnage.",
-   "genres": [
-    "Action"
-   ],
-   "release": "9 janv. 2020",
-   "developers": [
-    "CAPCOM Co., Ltd."
-   ],
-   "price": {
-    "free": false,
-    "final": "14,99€",
-    "initial": null,
-    "discount": 0
-   },
-   "metacritic": null,
-   "trailer": null,
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/1118012/",
    "copies": 1
   },
   {
@@ -3066,9 +2872,9 @@
    ],
    "price": {
     "free": false,
-    "final": "2,99€",
-    "initial": "4,99€",
-    "discount": 40
+    "final": "4,99€",
+    "initial": null,
+    "discount": 0
    },
    "metacritic": 73,
    "trailer": {
