@@ -355,7 +355,10 @@
   // reservations[appid] = [{ by, sent }, ...] : une entrée par clé réservée
   const resOf = (g) => reservations[g.appid] || [];
   const nCopies = (g) => g.copies || 1;
-  const freeCopies = (g) => Math.max(0, nCopies(g) - resOf(g).length);
+  // retired = jeux retirés par l'admin (plus aucune clé réservable)
+  let retired = new Set();
+  const isRetired = (g) => retired.has(Number(g.appid));
+  const freeCopies = (g) => isRetired(g) ? 0 : Math.max(0, nCopies(g) - resOf(g).length);
   const allSent = (g) => resOf(g).length > 0 && resOf(g).length >= nCopies(g) && resOf(g).every((r) => r.sent);
   // Jeux 18+ : masqués par défaut, affichés seulement après confirmation d'âge (pas mémorisée)
   let showAdult = false, showDlc = false;
@@ -364,7 +367,7 @@
   const DLC_NAMES = [/\bdlc\b/i, /deluxe kit/i, /pack deluxe/i, /generation zero/i, /iceborne/i, /sunbreak/i,
     /^carcassonne - (inns|the river|the princess|traders|winter)/i, /^splendor - /i, /^terraforming mars - /i];
   const isDlc = (g) => g.dlc === true || (!isAdult(g) && DLC_NAMES.some((r) => r.test(g.name)));
-  const shownGames = () => games.filter((g) => (isAdmin() || !allSent(g)) && (showAdult || !isAdult(g)) && (showDlc || !isDlc(g)));
+  const shownGames = () => games.filter((g) => (isAdmin() || (!allSent(g) && !isRetired(g))) && (showAdult || !isAdult(g)) && (showDlc || !isDlc(g)));
   function updateFilterBtns() {
     const na = games.filter(isAdult).length, nd = games.filter(isDlc).length;
     const a = $('#adultBtn'), d = $('#dlcBtn');
@@ -399,7 +402,8 @@
     grid.innerHTML = list.map((g) => {
       const n = nCopies(g), free = freeCopies(g), taken = resOf(g);
       let ribbon = '';
-      if (allSent(g)) ribbon = '<span class="ribbon">Envoyé</span>';
+      if (isRetired(g)) ribbon = '<span class="ribbon">Retiré</span>';
+      else if (allSent(g)) ribbon = '<span class="ribbon">Envoyé</span>';
       else if (free === 0) ribbon = n > 1 ? '<span class="ribbon">Plus de clé</span>' : `<span class="ribbon">Réservé par ${esc(taken[0]?.by)}</span>`;
       return `<button class="card ${free === 0 ? 'reserved' : ''} ${g.appid === activeId ? 'active' : ''}" data-id="${g.appid}" aria-label="${esc(g.name)}${free === 0 ? ', plus disponible' : ''}">
         <img class="cover" loading="lazy" src="${esc(g.image)}" alt="Jaquette de ${esc(g.name)}" data-fallback="${esc(g.header)}">
@@ -468,6 +472,8 @@
     document.body.classList.add('panel-open');
     panel.setAttribute('aria-hidden', 'false');
     document.querySelectorAll('.card').forEach((c) => c.classList.toggle('active', Number(c.dataset.id) === id));
+    const rtb = $('#retireBtn');
+    if (rtb) rtb.addEventListener('click', () => retireGame(id, rtb.dataset.undo === '1'));
     panelContent.querySelectorAll('.adm-btn').forEach((b) => b.addEventListener('click', () => markSent(id, b.dataset.login, b.dataset.undo === '1')));
     const rb = $('#reserveBtn');
     if (rb) rb.addEventListener('click', () => reserveGame(g.appid));
@@ -570,6 +576,14 @@
       credits = rows[0]?.credits ?? 0;
     } catch { credits = 0; }
   }
+  async function loadRetired() {
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/retires_noel?select=appid`,
+        { headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}` } });
+      const rows = await res.json();
+      retired = new Set(Array.isArray(rows) ? rows.map((r) => Number(r.appid)) : []);
+    } catch { retired = new Set(); }
+  }
   async function loadReservations() {
     try {
       const res = await fetch(`${SUPABASE_URL}/rest/v1/reservations_noel?select=appid,reserved_by,sent&order=reserved_at`,
@@ -603,6 +617,30 @@
     } catch { alert('Erreur réseau, réessaie.'); }
   }
 
+  // ---------- Admin : retirer un jeu (toutes ses clés restantes) ou le remettre ----------
+  async function retireGame(appid, undo) {
+    const g = games.find((x) => x.appid === appid);
+    if (!undo && !confirm(`Retirer « ${g?.name || appid} » de la réservation ?\nPlus aucune clé restante ne pourra être réservée (les réservations déjà faites restent).`)) return;
+    let code = sessionStorage.getItem('adminCode');
+    if (!code) { code = prompt('Code admin :'); if (!code) return; }
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/retirer_jeu_noel`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}` },
+        body: JSON.stringify({ p_appid: appid, p_code: code, p_undo: undo }),
+      });
+      const result = await res.json();
+      if (result === 'ok') {
+        sessionStorage.setItem('adminCode', code);
+        if (undo) retired.delete(Number(appid)); else retired.add(Number(appid));
+        render(); openPanel(appid);
+      } else {
+        sessionStorage.removeItem('adminCode');
+        alert(result === 'forbidden' ? 'Code admin incorrect.' : 'Erreur : lance d\'abord supabase-retirer-noel.sql dans Supabase.');
+      }
+    } catch { alert('Erreur réseau, réessaie.'); }
+  }
+
   // ---------- Réservation d'un jeu ----------
   const NOTE = 'style="background:rgba(255,211,106,.12);border-color:var(--accent);"';
   function reserveAreaHTML(g) {
@@ -624,7 +662,11 @@
         h += `<p class="status">Réservé par <strong>${list.map((r) => esc(r.by)).join(', ')}</strong>.</p>`;
       }
     }
-    if (free > 0) h += reserveAreaHTML(g);
+    if (isRetired(g)) h += '<p class="status">🚫 Ce jeu a été retiré de la réservation.</p>';
+    else if (free > 0) h += reserveAreaHTML(g);
+    if (isAdmin() && (isRetired(g) || free > 0)) {
+      h += `<p><button type="button" class="adm-btn" id="retireBtn" data-undo="${isRetired(g) ? 1 : 0}">${isRetired(g) ? '↩ Remettre en jeu' : '🚫 Retirer ce jeu (toutes les clés restantes)'}</button></p>`;
+    }
     return h;
   }
 
@@ -652,6 +694,9 @@
       } else if (result === 'no_credit') {
         credits = 0; renderAuth(); openPanel(appid);
         alert('Tu n\'as plus de flocon à dépenser pour le moment.');
+      } else if (result === 'retired') {
+        await loadRetired(); render(); openPanel(appid);
+        alert('Ce jeu vient d\'être retiré de la réservation.');
       } else if (result === 'no_stock') {
         openPanel(appid);
         alert('Ce jeu n\'est pas encore ouvert à la réservation, réessaie un peu plus tard.');
@@ -678,7 +723,7 @@
       grid.innerHTML = '<p class="empty">Impossible de charger games.json. Si tu ouvres le fichier directement depuis ton disque, lance plutôt un petit serveur local (ou passe par GitHub Pages).</p>';
       return;
     }
-    await loadReservations();
+    await Promise.all([loadReservations(), loadRetired()]);
     if (currentUser) await fetchCredits(currentUser);
     renderAuth();
 
