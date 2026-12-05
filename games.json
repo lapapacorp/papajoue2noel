@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T14:50:07.719Z",
+ "updatedAt": "2026-12-05T00:50:01.999Z",
  "games": [
   {
    "appid": 673130,
@@ -1276,37 +1276,6 @@
    "reviews": null,
    "url": "https://store.steampowered.com/app/1075190/",
    "copies": 1
-  },
-  {
-   "appid": 420560,
-   "name": "Firefighting Simulator - The Squad",
-   "image": "https://cdn.akamai.steamstatic.com/steam/apps/420560/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420560/header.jpg?t=1768874484",
-   "short": "Firefighting Simulator vous permet de découvrir la sensation de combattre le feu de près en tant que membre actif d'une équipe de pompiers située dans une grande ville des États-Unis – ensemble avec jusqu'à trois amis en coopération multijoueur – ou en mode solo.",
-   "about": "<span class=\"bb_img_ctn\"></span><br><br>Firefighting Simulator vous permet de découvrir la sensation de combattre le feu de près en tant que membre actif d'une équipe de pompiers située dans une grande ville des États-Unis. Déployez-vous dans plus de 40 lieux différents et réalisez des missions sur les 60 kilomètres carrés de la ville inspirée par la côte ouest de l'Amérique du Nord. Contrôlez les camions de pompiers Rosenbauer America reproduits fidèlement, éteignez des incendies et sauvez des civils en danger – ensemble avec jusqu'à trois amis en coopération multijoueur ou avec l'aide de coéquipiers IA en mode solo. <br><br>Vous aurez également à votre disposition du matériel authentique, comme les casques, les bottes et un équipement de respiration très connu des fabricants de matériel de lutte contre l'incendie en Amérique du Nord. <br><br>Alerte incendie ! Qu'attendez-vous ? Chaque minute compte ! Enfilez vos bottes, allumez le moteur du camion, les gyrophares et la sirène, et partez au plus vite sur les lieux pour combattre le feu et sauver des vies. <br><br>Qu'il s'agisse du quartier industriel, du quartier résidentiel ou du centre-ville : la ville a besoin de vous !<br><br><span class=\"bb_img_ctn\"></span><br><br><ul class=\"bb_ul\"><li>Le mode coop en multijoueur vous permet de jouer en équipe avec jusqu'à trois amis pour sauver des vies et, bien entendu, combattre les incendies. Dans l'équipe, vous êtes libres de prendre le rôle qui vous convient le mieux.<br></li><li>À un seul joueur, vous pourrez découvrir une expérience aussi réaliste que possible du combat contre les incendies dans une ville majeure des États-Unis en tant que chef d'une escouade de pompiers. Grâce à une interface d'ordres intuitive, vous pouvez assigner facilement des tâches à vos collègues IA et plonger vous-même au cœur de l'action. <br></li><li>La simulation du feu est des plus réalistes, y compris pour l'eau, la fumée, la chaleur, les explosions de fumées, les embrasements généralisés éclair, les feux de graisse et tout un tas d'autres types de feux, comme les feux électriques, les feux chimiques et les feux suite à des explosions.<br></li><li>Un système physique complexe assure une représentation réaliste des dégâts provoqués par les incendies et la propagation dynamique du feu.<br></li><li>Conduisez cinq des véhicules Rosenbauer America sous licence, comme le TP3® Pumper ou la plateforme hydraulique T-Rex®, le tout à travers une grande ville des États-Unis. Il y a même une vue au volant. <br></li><li>Utilisez de l'équipement authentique provenant de marques réputées dans le domaine de la lutte contre les incendies aux États-Unis, comme Cairns®, MSA G1® SCBA et HAIX®. <br></li><li>Grande rejouabilité avec 40 lieux différents, offrant chacun de nombreuses manières d'éteindre les feux, de jour comme de nuit.<br></li><li>Un didacticiel complet, des communications radio et des voix en anglais, des sous-titres dans de nombreuses langues, et des bruits de moteur recréés à la perfection pour une ambiance immersive.<br></li><li>Une ville des États-Unis détaillée de 60 kilomètres carrés avec différents quartiers, comme la zone industrielle, la zone résidentielle et le centre-ville.<br></li><li>Compatible avec les volants et les manettes standards<br></li><li>Un didacticiel complet vous apprend toutes les bases dont vous aurez besoin pour affronter le feu.</li></ul>",
-   "genres": [
-    "Action",
-    "Simulation"
-   ],
-   "release": "17 nov. 2020",
-   "developers": [
-    "Chronos Unterhaltungssoftware"
-   ],
-   "price": {
-    "free": false,
-    "final": "8,04€",
-    "initial": "22,99€",
-    "discount": 65
-   },
-   "metacritic": null,
-   "trailer": {
-    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256903388/movie.293x165.jpg?t=1661867405",
-    "mp4": null,
-    "webm": null
-   },
-   "reviews": null,
-   "url": "https://store.steampowered.com/app/420560/",
-   "copies": 3
   },
   {
    "appid": 1080020,
@@ -3047,6 +3016,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256968024/movie.293x165.jpg?t=1693994161",
     "mp4": null,
@@ -3078,6 +3048,7 @@
     "discount": 0
    },
    "metacritic": 68,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256968964/movie.293x165.jpg?t=1694707432",
     "mp4": null,
@@ -3109,6 +3080,7 @@
     "discount": 78
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256986590/movie.293x165.jpg?t=1701770863",
     "mp4": null,
@@ -3122,7 +3094,7 @@
    "appid": 924070,
    "name": "Arboria",
    "image": "https://cdn.akamai.steamstatic.com/steam/apps/924070/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924070/header.jpg?t=1795521196",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924070/header.jpg?t=1796239485",
    "short": "Entamez un périple dans ce rogue-lite à l'univers de dark fantasy. Incarnez un guerrier Yotun, aventurez-vous au cœur du monde changeant de Durnar, et percez les mystères de votre tribu. Utilisez un éventail d'armes symbiotiques pour combattre vos ennemis et mutez pour devenir encore plus fort.",
    "about": "<span class=\"bb_img_ctn\"></span><br><br><i><strong>Arboria</strong></i> est un RPG d'action 3D en vue objective de type roguelite. Incarnez un guerrier Yotun pour explorer des dédales en génération procédurale, utilisez un ensemble d'outils pour surmonter les obstacles, éliminez des ennemis à l'aide d'armes symbiotiques et mutez pour devenir plus fort.<br><span class=\"bb_img_ctn\"></span><br>La tribu des Yotunz est menacée d'extinction depuis qu'une maladie accable l'Arbre Père, source de vie.<br><br>Devenez l'Être Élu qui le sauvera en quittant la sécurité du Refuge, et aventurez-vous dans le Trou jusqu'aux terres de Durnar, un domaine vaste et en perpétuelle évolution. Le monde souterrain vous réservera toujours plus de dangers et de mystères, à mesure que vous vous enfoncerez dans ses entrailles...<br><br><span class=\"bb_img_ctn\"></span><h2 class=\"bb_tag\" >Fonctionnalités principales:</h2><ul class=\"bb_ul\"><li>Explorez des dédales et d'autres zones générées aléatoirement<br></li><li>Utilisez un arsenal d'armes symbiotiques et de bio-mutations<br></li><li>Choisissez des améliorations parmi un large éventail<br></li><li>Rencontrez les habitants insolites du Refuge<br></li><li>Affrontez des boss et des ennemis uniques en leur genre</li></ul><br><span class=\"bb_img_ctn\"></span><br><br>Les guerriers ne vivent pas longtemps, mais leurs exploits restent gravés à jamais dans les histoires et le sang des Yotunz. Plus vous combattrez avec brio, plus les futurs guerriers gagneront en puissance et en rapidité.<br><br>Soignez l'Arbre Père et faites rejaillir les pouvoirs de votre tribu.",
    "genres": [
@@ -3137,11 +3109,12 @@
    ],
    "price": {
     "free": false,
-    "final": "16,79€",
-    "initial": null,
-    "discount": 0
+    "final": "3,35€",
+    "initial": "16,79€",
+    "discount": 80
    },
    "metacritic": 75,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256850798/movie.293x165.jpg?t=1631190210",
     "mp4": null,
@@ -3172,6 +3145,7 @@
     "discount": 20
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257451371/1eb72c74356e7f34b9d3aecbb7e5d372556c01c6/movie_600x337.jpg?t=1791997256",
     "mp4": null,
@@ -3205,6 +3179,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257032166/movie.293x165.jpg?t=1718813830",
     "mp4": null,
@@ -3237,6 +3212,7 @@
     "discount": 0
    },
    "metacritic": 82,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257059190/2379a3dd019f4d1b83be5b8c489bc9174a131547/movie_600x337.jpg?t=1731042193",
     "mp4": null,
@@ -3267,6 +3243,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256683340/movie.293x165.jpg?t=1492544821",
     "mp4": null,
@@ -3292,11 +3269,12 @@
    ],
    "price": {
     "free": false,
-    "final": "14,99€",
-    "initial": null,
-    "discount": 0
+    "final": "5,99€",
+    "initial": "14,99€",
+    "discount": 60
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256909151/movie.293x165.jpg?t=1664878543",
     "mp4": null,
@@ -3329,6 +3307,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257080332/2193714dc61b3ee82ed9ba6514aa138585123cbd/movie_600x337.jpg?t=1733766109",
     "mp4": null,
@@ -3356,10 +3335,11 @@
    "price": {
     "free": true,
     "final": "Gratuit",
-    "initial": null,
-    "discount": 0
+    "initial": "59,99€",
+    "discount": 75
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256897385/movie.293x165.jpg?t=1658448122",
     "mp4": null,
@@ -3392,6 +3372,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257374536/1db24f118acd5d0af881f5c16149fb10c6bd7aaf/movie_600x337.jpg?t=1784902875",
     "mp4": null,
@@ -3422,6 +3403,7 @@
     "discount": 0
    },
    "metacritic": 73,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736148/movie.293x165.jpg?t=1542712288",
     "mp4": null,
@@ -3453,6 +3435,7 @@
     "discount": 40
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256945859/movie.293x165.jpg?t=1683577625",
     "mp4": null,
@@ -3481,6 +3464,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": null,
    "reviews": null,
    "url": "https://store.steampowered.com/app/2565670/",
@@ -3502,11 +3486,12 @@
    ],
    "price": {
     "free": false,
-    "final": "4,99€",
-    "initial": "24,99€",
-    "discount": 80
+    "final": "24,99€",
+    "initial": null,
+    "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256804776/movie.293x165.jpg?t=1604391275",
     "mp4": null,
@@ -3537,6 +3522,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": true,
    "trailer": null,
    "reviews": null,
    "url": "https://store.steampowered.com/app/464202/",
@@ -3563,6 +3549,7 @@
     "discount": 0
    },
    "metacritic": 71,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256739724/movie.293x165.jpg?t=1547830864",
     "mp4": null,
@@ -3596,6 +3583,7 @@
     "discount": 64
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256957844/movie.293x165.jpg?t=1689180292",
     "mp4": null,
@@ -3627,6 +3615,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256873752/movie.293x165.jpg?t=1644860763",
     "mp4": null,
@@ -3657,6 +3646,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256901304/movie.293x165.jpg?t=1661064810",
     "mp4": null,
@@ -3682,11 +3672,12 @@
    ],
    "price": {
     "free": false,
-    "final": "24,99€",
-    "initial": null,
-    "discount": 0
+    "final": "7,49€",
+    "initial": "24,99€",
+    "discount": 70
    },
    "metacritic": 69,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256765142/movie.293x165.jpg?t=1571745511",
     "mp4": null,
@@ -3718,6 +3709,7 @@
     "discount": 60
    },
    "metacritic": 76,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256709026/movie.293x165.jpg?t=1747289788",
     "mp4": null,
@@ -3749,6 +3741,7 @@
     "discount": 55
    },
    "metacritic": 83,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257178971/55ea869522472b86d04480ef25e95cc960ade205/movie_600x337.jpg?t=1754482838",
     "mp4": null,
@@ -3781,6 +3774,7 @@
     "discount": 50
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256873357/movie.293x165.jpg?t=1655952946",
     "mp4": null,
@@ -3812,6 +3806,7 @@
     "discount": 50
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256746313/movie.293x165.jpg?t=1563582487",
     "mp4": null,
@@ -3843,6 +3838,7 @@
     "discount": 50
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256781629/movie.293x165.jpg?t=1594829950",
     "mp4": null,
@@ -3856,7 +3852,7 @@
    "appid": 1169040,
    "name": "Necesse",
    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1169040/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/f174a1bf95172169ec5822676e56428fe3201b23/header_alt_assets_8.jpg?t=1796061942",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/f174a1bf95172169ec5822676e56428fe3201b23/header_alt_assets_8.jpg?t=1796124375",
    "short": "Dans un monde procédural infini, bâtissez, accomplissez des quêtes et partez en conquête. En solo ou en équipe, établissez votre camp, explorez des donjons, affrontez des monstres, extrayez des minerais, fabriquez des équipements et recrutez des colons !",
    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"></span>Construisez des bâtiments. Faites des quêtes. Partez en conquête. Le monde en génération procédurale de Necesse est infini et rempli de mystères. Construisez votre campement et prenez la tête d’expéditions contre des rois pirates, des dragons et des mages déchus. Passerez-vous vos journées à explorer des donjons, chercher des trésors et des matières premières pour fabriquer vos équipements ? Ou répondrez-vous à l’appel de l’aventure et traverserez-vous des océans pour combattre des adversaires dignes de votre puissance ? Recrutez des colons avec des compétences particulières et travaillez avec eux pour extraire différentes sortes de minerais, fabriquer des équipements adaptés à votre style de jeu préféré, et bâtir un village florissant. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Jouez en solo ou en coop… ou créez un serveur dédié avec des centaines d’autres joueurs. Ce monde est infini et s’adapte à votre façon de jouer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span><span class=\"bb_img_ctn\"></span></p><p class=\"bb_paragraph\" >Faites évoluer votre humble campement en construisant des fermes, des vergers et des ateliers. Recrutez des colons pour travailler dans vos champs, prendre soin de vos animaux et récolter des ressources sans les surveiller en permanence. Utilisez leurs compétences pour préparer votre prochaine expédition tandis qu’ils agrandissent votre campement. Engagez des gardes et fabriquez des pièges pour vous protéger des dangers extérieurs. Vendez vos marchandises et utilisez vos richesses pour échanger avec les campements voisins et obtenir des équipements autrement hors d’atteinte.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span><span class=\"bb_img_ctn\"></span></p><p class=\"bb_paragraph\" >Que vous jouiez en solo ou avec des amis, ou que vous créiez un serveur dédié pour des centaines de joueurs, le monde de Necesse et les menaces qui l’habitent s’adaptent à votre mode de jeu pour vous compliquer la vie. Explorez cet univers librement ou participez à des quêtes spécifiques pour affronter des monstres uniques, éparpillés dans différents biomes. Deviendrez-vous un archer hors pair, un champion du corps à corps ou un maître des arts magiques ? Vos amis établiront-ils des campements rivaux au vôtre, ou bien mettrez-vous en commun votre force et vos ressources pour construire un gigantesque campement ? Face à un boss surpuissant, ferez-vous équipe avec vos amis pour tirer le meilleur parti de vos aptitudes, ou tenterez-vous de vous approprier toute la gloire ?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span><span class=\"bb_img_ctn\"></span></p><p class=\"bb_paragraph\" >Abattez des arbres, extrayez des minerais, ramassez des herbes, mais aussi les corps des monstres vaincus, et utilisez ces matériaux pour fabriquer des murs, du mobilier ou des armures, des potions, des parchemins, des babioles et des armes. Vous ne pourrez obtenir certains équipements qu’en battant des ennemis spéciaux. Pour les autres, vous pouvez les fabriquer dans vos divers ateliers pour vous équiper vous, vos amis de passage ou vos loyaux colons. Débloquez des équipements, obtenez de nouvelles ressources et découvrez de nombreuses manières de fabriquer des objets, construire des édifices et jouer à Necesse… testez des combinaisons d’équipement infinies pour essayer des nouveautés en permanence.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Jouez à votre manière en personnalisant le niveau de difficulté et les règles du monde pour jouer selon vos envies. Si vous n’aimez pas être pris par surprise à votre campement, désactivez les pilleurs, et modifiez des paramètres comme la durée des jours/nuits ou le niveau de difficulté des boss. Des perroquets, pingouins, lampes de génie et autres autruches, en passant par des tenues uniques, vous ne manquerez pas de choix dans Necesse. Que vous jouiez en solo ou en équipe, que la difficulté soit au maximum ou au minimum, chaque partie est l’occasion de prendre part à une aventure épique comme vous n’en avez jamais vécu.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"></span></p>",
    "genres": [
@@ -3876,8 +3872,9 @@
     "discount": 35
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
-    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257388359/5c7ee9efe38f0366da52c7024747b0fb408a3253/movie_600x337.jpg?t=1785430624",
+    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257531681/5235cb08ef9c42df47b4863e2320f0f639fb9fdd/movie_600x337.jpg?t=1796121882",
     "mp4": null,
     "webm": null
    },
@@ -3901,11 +3898,12 @@
    ],
    "price": {
     "free": false,
-    "final": "9,99€",
-    "initial": "19,99€",
-    "discount": 50
+    "final": "19,99€",
+    "initial": null,
+    "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256835223/movie.293x165.jpg?t=1622825295",
     "mp4": null,
@@ -3939,6 +3937,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256985456/movie.293x165.jpg?t=1701972658",
     "mp4": null,
@@ -3970,6 +3969,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2031834/movie.293x165.jpg?t=1447361299",
     "mp4": null,
@@ -4001,6 +4001,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": true,
    "trailer": null,
    "reviews": null,
    "url": "https://store.steampowered.com/app/1287820/",
@@ -4031,6 +4032,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256819339/movie.293x165.jpg?t=1620198448",
     "mp4": null,
@@ -4044,7 +4046,7 @@
    "appid": 872670,
    "name": "SCP: 5K",
    "image": "https://cdn.akamai.steamstatic.com/steam/apps/872670/library_600x900.jpg",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872670/header.jpg?t=1786536356",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872670/header.jpg?t=1796335478",
    "short": "SCP: 5K is a co-op or singleplayer tactical horror FPS project that puts players in the midst of a conspiracy where the SCP Foundation has turned on humanity. Enjoy Early Access as we continue to work towards a completed full release of the project!",
    "about": "<p class=\"bb_paragraph\" >The SCP Foundation has gone dark. Disturbing intel from one of the many Foundation sites, Area-12, an underground biological research and containment facility in West Virginia, has been forwarded to an anomalous branch of the FBI, the Unusual Incidents Unit (UIU).</p><p class=\"bb_paragraph\" >Upon arrival the UIU are ambushed and trapped within Area-12 by a facility wide lock-down, leaving you alone and without backup. For reasons yet unclear, Area-12 has adopted a new agenda: creating weaponized hybrids of anomalous creatures. Now the UIU must get to the bottom of “why” and stop them before these monstrosities are unleashed on innocent civilians.</p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></p><p class=\"bb_paragraph\" >Anomalies are reality-defying objects, artifacts and creatures that inhabit the cracks in our world. These anomalies are what the SCP Foundation was supposed to contain; and their anomalous nature makes them dangerous to the likes of you. </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >SCP-173-B // The Sculpture</p></li><li><p class=\"bb_paragraph\" >SCP-610 // The Flesh that Hates</p></li><li><p class=\"bb_paragraph\" >SCP-7528 // Screen Anomaly</p></li><li><p class=\"bb_paragraph\" >SCP-1262 // Seed of Destruction</p></li><li><p class=\"bb_paragraph\" >SCP-3199 // Humans Refuted</p></li><li><p class=\"bb_paragraph\" >SCP-621 // Hypnobulbs </p></li><li><p class=\"bb_paragraph\" >SCP-098 // Surgeon Crabs </p></li><li><p class=\"bb_paragraph\" >SCP-7566 // Door Squid</p><p class=\"bb_paragraph\" > </p></li></ul><p class=\"bb_paragraph\" >Within Area-12, there are reports of the Foundation experimenting with hybrid anomalies; brutal SCP combinations, bred for ultimate destruction.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Vx-026 // Infector</p></li><li><p class=\"bb_paragraph\" >Vx-349 // Resonator</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Raid on Area-12</strong> // UIU Operatives infiltrate Area-12, West Virginia, which is at the center of disturbing events surrounding the SCP Foundation // 4-6 players </p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Ghosts of the South Gate</strong> // GOC Investigate a remote research outpost, NSIS-4, Antarctica after receiving intel from UIU operatives at Area-12 about development of a 'biological weapon' // 4-6 players </p></li></ul><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Discover Program // 1-6 players</p></li><li><p class=\"bb_paragraph\" >Wave Survival Classic // 1-8 players </p></li><li><p class=\"bb_paragraph\" >Raid on Outpost Axiom // 1-8 players</p></li><li><p class=\"bb_paragraph\" >Outpost Axiom PvP // 2-16 players</p></li><li><p class=\"bb_paragraph\" >Weapons Testing // 1-6 players</p></li><li><p class=\"bb_paragraph\" >PvP Testing // 4-14 players</p></li></ul><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Tactical Gunplay</strong> // Grounded tactical combat utilizing vaulting, peeking corners, breaching doors, and detailed weapon customization</p></li><li><p class=\"bb_paragraph\" ><strong>Investigation</strong> // Observe your surroundings to look for clues that will help you complete your objectives and find valuable resources or additional intel</p></li><li><p class=\"bb_paragraph\" ><strong>Lore + Reporting</strong> // Take in as much or as little lore as you like by not only choosing what documents and audio logs you are collecting and observing with your tablet, but also what you find interesting enough to report over radio to your ToC</p></li><li><p class=\"bb_paragraph\" ><strong>Immersive Audio</strong> // Detailed audio design with occlusion-based wall muffling and spatialized/proximity voice chat</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"></span></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Take advantage of NVIDIA® DLSS, NVIDIA® NIS, and AMD® FidelityFX Super Resolution (FSR) for enhanced visual performance.</p></li><li><p class=\"bb_paragraph\" >Ultra-wide support for an immersive gaming experience.</p></li></ul>",
    "genres": [
@@ -4065,6 +4067,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257186991/7d2b16cc31529487d89edff0f0c788a57359eeeb/movie_600x337.jpg?t=1756935842",
     "mp4": null,
@@ -4092,11 +4095,12 @@
    ],
    "price": {
     "free": false,
-    "final": "7,99€",
-    "initial": "19,99€",
-    "discount": 60
+    "final": "19,99€",
+    "initial": null,
+    "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256942220/movie.293x165.jpg?t=1683115620",
     "mp4": null,
@@ -4125,11 +4129,12 @@
    ],
    "price": {
     "free": false,
-    "final": "12,99€",
-    "initial": null,
-    "discount": 0
+    "final": "2,98€",
+    "initial": "12,99€",
+    "discount": 77
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256950113/movie.293x165.jpg?t=1685605225",
     "mp4": null,
@@ -4161,6 +4166,7 @@
     "discount": 40
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256945744/movie.293x165.jpg?t=1684270127",
     "mp4": null,
@@ -4194,6 +4200,7 @@
     "discount": 0
    },
    "metacritic": null,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256757337/movie.293x165.jpg?t=1715336073",
     "mp4": null,
@@ -4221,11 +4228,12 @@
    ],
    "price": {
     "free": false,
-    "final": "2,99€",
-    "initial": "24,99€",
-    "discount": 88
+    "final": "24,99€",
+    "initial": null,
+    "discount": 0
    },
    "metacritic": 81,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256988369/movie.293x165.jpg?t=1702995006",
     "mp4": null,
@@ -4257,6 +4265,7 @@
     "discount": 0
    },
    "metacritic": 80,
+   "dlc": false,
    "trailer": {
     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256736818/movie.293x165.jpg?t=1547164497",
     "mp4": null,
